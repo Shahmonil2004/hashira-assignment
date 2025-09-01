@@ -24,6 +24,9 @@ gcc main.c convert.c solve.c -o program -lm
 - Test Case 1: **3**
 - Test Case 2: **-598257100918464406**
 
+<img width="1507" height="736" alt="image" src="https://github.com/user-attachments/assets/cc070833-b70a-4e91-a6f8-cebe6d3ed7b3" />
+
+
 ## What I Learned
 - Base conversion for different number systems
 - Mathematical interpolation techniques
