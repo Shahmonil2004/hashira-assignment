@@ -1,0 +1,13 @@
+Hashira Assignment Solution
+===========================
+
+Test Case 1:
+Points after conversion:
+(1, 4)
+(2, 7)
+(3, 12)
+Secret: 3
+
+Test Case 2:
+Using 7 points for calculation
+Secret: -598257100918464406
